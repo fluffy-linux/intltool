@@ -1,3 +1,10 @@
+intltool (0.31.2-1) unstable; urgency=low
+
+  * GNOME team upload.
+  * New upstream release.
+
+ -- Jordi Mallach <jordi@debian.org>  Mon, 30 Aug 2004 11:01:03 +0200
+
 intltool (0.31.1-2) unstable; urgency=high
 
   * [debian/control.in] Build-depend on libxml-parser-perl. (Closes: #264064)
