@@ -1,3 +1,14 @@
+intltool (0.31.1-1) unstable; urgency=low
+
+  * GNOME team upload.
+  * New upstream release.
+  * debian/control.in:
+    + actually depend on automake1.7, which is the latest version supported by
+      our gnome-common.
+    + add dependency on file (closes: #261253).
+
+ -- Jordi Mallach <jordi@debian.org>  Wed, 28 Jul 2004 10:45:56 +0200
+
 intltool (0.31-1) unstable; urgency=low
 
   * GNOME team upload.

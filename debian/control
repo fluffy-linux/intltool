@@ -8,7 +8,7 @@ Standards-Version: 3.6.1
 
 Package: intltool
 Architecture: all
-Depends: gettext (>= 0.10.36-1), patch, automake1.8 | automaken, ${perl:Depends}, libxml-parser-perl
+Depends: gettext (>= 0.10.36-1), patch, automake1.7 | automaken, ${perl:Depends}, libxml-parser-perl, file
 Conflicts: xml-i18n-tools
 Replaces: xml-i18n-tools
 Provides: xml-i18n-tools
