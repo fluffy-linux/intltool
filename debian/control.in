@@ -8,7 +8,7 @@ Standards-Version: 3.6.1
 
 Package: intltool
 Architecture: all
-Depends: gettext (>= 0.10.36-1), patch, automaken, ${perl:Depends}, libxml-parser-perl
+Depends: gettext (>= 0.10.36-1), patch, automake1.8 | automaken, ${perl:Depends}, libxml-parser-perl
 Conflicts: xml-i18n-tools
 Replaces: xml-i18n-tools
 Provides: xml-i18n-tools
@@ -17,5 +17,5 @@ Description: Utility scripts for internationalizing XML
  ui, nautilus theme and other XML files into the po files.
  .
  Automatically merges translations from po files back into .oaf files
- (encoding to be 7-bit clean). I can also extend this merging
- mechanism to support other types of XML files.
+ (encoding to be 7-bit clean). The merging mechanism can also be
+ extended to support other types of XML files.
