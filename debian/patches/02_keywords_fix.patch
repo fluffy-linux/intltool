@@ -1,0 +1,22 @@
+diff -Nuar intltool-0.29.orig/intltool-update.in intltool-0.29/intltool-update.in
+--- intltool-0.29.orig/intltool-update.in	2004-01-19 17:27:49.000000000 +0100
++++ intltool-0.29/intltool-update.in	2004-01-24 12:49:47.000000000 +0100
+@@ -947,16 +947,16 @@
+ sub FindPOTKeywords
+ {
+ 
++    my $keywords = "--keyword\=\_ --keyword\=N\_ --keyword\=U\_";
+     my $make_source; { 
+ 	local (*IN);
+-	open (IN, "<Makefile.in.in") || die "can't open Makefile.in.in: $!";
++	open (IN, "<Makefile.in.in") || return $keywords;
+ 	seek (IN, 0, 0);
+ 	local $/; # slurp mode
+ 	$make_source = <IN>;
+ 	close IN;
+     }
+ 
+-    my $keywords = "--keyword\=\_ --keyword\=N\_ --keyword\=U\_";
+     # \s makes this not work, why?
+     $keywords = $1 if $make_source =~ /^XGETTEXT_KEYWORDS[ ]*=\[?([^\n\]]+)/m;
+     
