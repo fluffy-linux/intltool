@@ -1,6 +1,6 @@
 diff -Nuar --exclude=Makefile.in intltool-0.31.orig/config.guess intltool-0.31/config.guess
---- intltool-0.31.orig/config.guess	1970-01-01 01:00:00.000000000 +0100
-+++ intltool-0.31/config.guess	2004-07-23 13:36:55.000000000 +0200
+--- config.guess	1970-01-01 01:00:00.000000000 +0100
++++ config.guess	2004-07-23 13:36:55.000000000 +0200
 @@ -0,0 +1,1459 @@
 +#! /bin/sh
 +# Attempt to guess a canonical system name.
@@ -1462,8 +1462,8 @@ diff -Nuar --exclude=Makefile.in intltool-0.31.orig/config.guess intltool-0.31/c
 +# time-stamp-end: "'"
 +# End:
 diff -Nuar --exclude=Makefile.in intltool-0.31.orig/config.sub intltool-0.31/config.sub
---- intltool-0.31.orig/config.sub	1970-01-01 01:00:00.000000000 +0100
-+++ intltool-0.31/config.sub	2004-07-23 13:36:55.000000000 +0200
+--- config.sub	1970-01-01 01:00:00.000000000 +0100
++++ config.sub	2004-07-23 13:36:55.000000000 +0200
 @@ -0,0 +1,1549 @@
 +#! /bin/sh
 +# Configuration validation subroutine script.
@@ -3015,8 +3015,8 @@ diff -Nuar --exclude=Makefile.in intltool-0.31.orig/config.sub intltool-0.31/con
 +# time-stamp-end: "'"
 +# End:
 diff -Nuar --exclude=Makefile.in intltool-0.31.orig/install-sh intltool-0.31/install-sh
---- intltool-0.31.orig/install-sh	1970-01-01 01:00:00.000000000 +0100
-+++ intltool-0.31/install-sh	2004-07-23 13:36:55.000000000 +0200
+--- install-sh	1970-01-01 01:00:00.000000000 +0100
++++ install-sh	2004-07-23 13:36:55.000000000 +0200
 @@ -0,0 +1,269 @@
 +#!/bin/sh
 +#
@@ -3288,8 +3288,8 @@ diff -Nuar --exclude=Makefile.in intltool-0.31.orig/install-sh intltool-0.31/ins
 +
 +exit 0
 diff -Nuar --exclude=Makefile.in intltool-0.31.orig/missing intltool-0.31/missing
---- intltool-0.31.orig/missing	1970-01-01 01:00:00.000000000 +0100
-+++ intltool-0.31/missing	2004-07-23 13:36:55.000000000 +0200
+--- missing	1970-01-01 01:00:00.000000000 +0100
++++ missing	2004-07-23 13:36:55.000000000 +0200
 @@ -0,0 +1,198 @@
 +#! /bin/sh
 +# Common stub for a few missing GNU programs while installing.
