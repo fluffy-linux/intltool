@@ -1,1 +1,4 @@
-ftp.gnome.org	/pub/GNOME/stable/sources/intltool	intltool-(.*)\.tar\.gz	debian	debian/uupdate
+version=2
+ftp://ftp.gnome.org/pub/GNOME/sources/intltool/0.29/ \
+	intltool-(.*)\.tar\.gz \
+	debian uupdate
