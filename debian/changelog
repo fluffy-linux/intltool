@@ -5,10 +5,8 @@ intltool (0.31-1) unstable; urgency=low
   * debian/control.in:
     + don't depend on automaken, add that as an alternative to automake1.8.
     + fix description a bit.
-  * debian/patches/01_autotools_missing_files.patch: temporary workaround
-    to add files needed by configure.
 
- -- Jordi Mallach <jordi@debian.org>  Fri, 23 Jul 2004 13:26:26 +0200
+ -- Jordi Mallach <jordi@debian.org>  Fri, 23 Jul 2004 16:26:26 +0200
 
 intltool (0.30-1) unstable; urgency=low
 
