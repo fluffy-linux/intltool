@@ -1,3 +1,11 @@
+intltool (0.30-1) unstable; urgency=low
+
+  * GNOME Team Upload.
+  * debian/patches/01_aclocal_warnings_fix.patch: removed, fixed upstream.
+  * debian/patches/02_keywords_fix.patch: removed, applied upstream.
+
+ -- Jordi Mallach <jordi@debian.org>  Wed,  4 Feb 2004 10:17:02 +0100
+
 intltool (0.29-2) unstable; urgency=low
 
   * GNOME Team Upload.
