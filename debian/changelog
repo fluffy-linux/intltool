@@ -1,10 +1,10 @@
-intltool (0.32.1-2) UNRELEASED; urgency=low
+intltool (0.33-1) unstable; urgency=low
 
+  * New upstream release.
   * Gustavo Noronha Silva:
-  - debian/watch:
-   + updated to watch for 0.32 versions
+    - debian/watch: updated to watch for 0.33 versions.
 
- -- Gustavo Noronha Silva <kov@debian.org>  Thu, 13 Jan 2005 11:34:06 -0200
+ -- Jordi Mallach <jordi@debian.org>  Tue, 25 Jan 2005 22:56:05 +0100
 
 intltool (0.32.1-1) unstable; urgency=low
 
