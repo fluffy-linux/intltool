@@ -3,7 +3,7 @@ Section: devel
 Priority: optional
 Maintainer: Takuo KITAME <kitame@debian.org>
 Uploaders: @GNOME_TEAM@
-Build-Depends-Indep: debhelper (>= 4.1.0), cdbs, gnome-pkg-tools
+Build-Depends-Indep: debhelper (>= 4.1.0), cdbs, gnome-pkg-tools, libxml-parser-perl
 Standards-Version: 3.6.1
 
 Package: intltool

@@ -1,3 +1,9 @@
+intltool (0.31.1-2) unstable; urgency=high
+
+  * [debian/control.in] Build-depend on libxml-parser-perl. (Closes: #264064)
+
+ -- J.H.M. Dassen (Ray) <jdassen@debian.org>  Sat,  7 Aug 2004 13:38:26 +0200
+
 intltool (0.31.1-1) unstable; urgency=low
 
   * GNOME team upload.
