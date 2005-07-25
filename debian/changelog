@@ -1,6 +1,11 @@
-intltool (0.34-1) unstable; urgency=low
+intltool (0.34-2) unstable; urgency=low
 
   * Set Maintainer to Jordi Mallach.
+
+ -- Loic Minier <lool@dooz.org>  Mon, 25 Jul 2005 21:35:45 +0200
+
+intltool (0.34-1) unstable; urgency=low
+
   * New upstream release.
   * Bump Standards-Version to 3.6.2.
 
