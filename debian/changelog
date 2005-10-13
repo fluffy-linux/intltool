@@ -1,3 +1,10 @@
+intltool (0.34.1-1) unstable; urgency=low
+
+  * New upstream version:
+    - fixes a mangpage typo (Closes: #311444).
+
+ -- Sebastien Bacher <seb128@debian.org>  Tue,  2 Aug 2005 18:32:06 +0200
+
 intltool (0.34-1) unstable; urgency=low
 
   * Set Maintainer to Jordi Mallach.
