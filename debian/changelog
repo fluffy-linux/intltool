@@ -1,3 +1,10 @@
+intltool (0.34.1-2) unstable; urgency=low
+
+  * debian/patches/01_enconding-neutrality.patch: make intltool-extract
+    encoding-neutral (Bugzilla #55204).
+
+ -- Jordi Mallach <jordi@debian.org>  Sat, 31 Dec 2005 15:19:48 +0100
+
 intltool (0.34.1-1) unstable; urgency=low
 
   * New upstream version:
