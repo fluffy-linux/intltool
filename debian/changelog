@@ -1,3 +1,12 @@
+intltool (0.34.2-1) unstable; urgency=low
+
+  * New upstream release.
+  * [debian/patches/01_enconding-neutrality.patch] Removed; has been integrated
+    upstream.
+  * [debian/copyright] Updated FSF's address.
+
+ -- J.H.M. Dassen (Ray) <jdassen@debian.org>  Sat, 11 Feb 2006 13:36:04 +0100
+
 intltool (0.34.1-2) unstable; urgency=low
 
   * debian/patches/01_enconding-neutrality.patch: make intltool-extract
