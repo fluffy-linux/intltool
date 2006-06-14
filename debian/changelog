@@ -1,3 +1,10 @@
+intltool (0.35.0-2) unstable; urgency=low
+
+  * Add NEWS.Debian to warn about backwards incompatibility of the macros
+    shipped therein.
+
+ -- Loic Minier <lool@dooz.org>  Wed, 14 Jun 2006 20:22:22 +0200
+
 intltool (0.35.0-1) unstable; urgency=low
 
   * New upstream release.

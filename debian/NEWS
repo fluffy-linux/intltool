@@ -1,0 +1,9 @@
+intltool (0.35.0-2) unstable; urgency=low
+
+  WARNING: This release of intltool includes updated m4 macros (intltool.m4)
+  which are not compatible with the intltool-* tools from prior releases.
+
+  If you call "aclocal" in a source tree, you certainly also want to call
+  "intltoolize --force --copy" to update the the intltool-*.in scripts.
+
+ -- Loic Minier <lool@dooz.org>  Wed, 14 Jun 2006 20:19:02 +0200
