@@ -4,7 +4,7 @@ Priority: optional
 Maintainer: Jordi Mallach <jordi@debian.org>
 Uploaders: @GNOME_TEAM@
 Build-Depends: debhelper (>= 4.1.0), cdbs, gnome-pkg-tools
-Build-Depends-Indep: debhelper (>= 4.1.0), cdbs, gnome-pkg-tools, libxml-parser-perl
+Build-Depends-Indep: libxml-parser-perl
 Standards-Version: 3.7.2.0
 
 Package: intltool

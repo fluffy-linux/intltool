@@ -1,3 +1,9 @@
+intltool (0.35.0-3) UNRELEASED; urgency=low
+
+  * Remove debhelper, cdbs, and gnome-pkg-tools from Build-Depends-Indep.
+
+ -- Loic Minier <lool@dooz.org>  Thu, 15 Jun 2006 21:23:19 +0200
+
 intltool (0.35.0-2) unstable; urgency=low
 
   * Add NEWS.Debian to warn about backwards incompatibility of the macros
