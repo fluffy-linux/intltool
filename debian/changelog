@@ -1,9 +1,12 @@
-intltool (0.35.0-3) UNRELEASED; urgency=low
+intltool (0.35.0-3) unstable; urgency=high
 
   * Remove debhelper, cdbs, and gnome-pkg-tools from Build-Depends-Indep.
   * Remove obsolete Conflicts / Replaces on xml-i18n-tools.
+  * New patch, 10_define-and-subst-datadirname, to compute DATADIRNAME as
+    glib-gettext did it, and AC_SUBST() it; thanks Jurij Smakov; committed in
+    upstream CVS; GNOME #345255; closes: #373643.
 
- -- Loic Minier <lool@dooz.org>  Thu, 15 Jun 2006 21:23:52 +0200
+ -- Loic Minier <lool@dooz.org>  Tue, 24 Oct 2006 21:50:28 +0200
 
 intltool (0.35.0-2) unstable; urgency=low
 
