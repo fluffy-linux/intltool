@@ -1,3 +1,9 @@
+intltool (0.35.5-2) unstable; urgency=low
+
+  * Upload to unstable; drop check-dist include.
+
+ -- Loic Minier <lool@dooz.org>  Wed, 11 Apr 2007 10:52:09 +0200
+
 intltool (0.35.5-1) experimental; urgency=low
 
   * Add a get-orig-source target to retrieve the upstream tarball.
