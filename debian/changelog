@@ -1,8 +1,13 @@
-intltool (0.35.0-4) UNRELEASED; urgency=low
+intltool (0.35.5-1) experimental; urgency=low
 
   * Add a get-orig-source target to retrieve the upstream tarball.
+  * New upstream releases.
+    - Target at experimental.
+    - Include the new check-dist Makefile to prevent accidental uploads to
+      unstable; bump build-dep on gnome-pkg-tools to >= 0.10.
+    - Drop patch 10_define-and-subst-datadirname, merged upstream.
 
- -- Loic Minier <lool@dooz.org>  Tue,  9 Jan 2007 14:33:09 +0100
+ -- Loic Minier <lool@dooz.org>  Mon, 26 Feb 2007 21:05:45 +0100
 
 intltool (0.35.0-3) unstable; urgency=high
 
