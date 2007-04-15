@@ -1,3 +1,10 @@
+intltool (0.35.5-4) unstable; urgency=low
+
+  * New patch, 71_m4-warnings, fixes warnings in m4 macros; thanks
+    Guillem Jover; GNOME #430093; closes: #419424.
+
+ -- Loic Minier <lool@dooz.org>  Sun, 15 Apr 2007 22:27:09 +0200
+
 intltool (0.35.5-3) unstable; urgency=low
 
   * New patch, 70_fix-intltool-extract-check, fixes the -x test on
