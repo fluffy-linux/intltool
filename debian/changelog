@@ -1,3 +1,11 @@
+intltool (0.35.5-3) unstable; urgency=low
+
+  * New patch, 70_fix-intltool-extract-check, fixes the -x test on
+    intltool-extract which did not expand the full PATH; from SVN r674;
+    GNOME #413461; closes: #419262.
+
+ -- Loic Minier <lool@dooz.org>  Sun, 15 Apr 2007 13:07:30 +0200
+
 intltool (0.35.5-2) unstable; urgency=low
 
   * Upload to unstable; drop check-dist include.
