@@ -1,3 +1,9 @@
+intltool (0.36.0-2) UNRELEASED; urgency=low
+
+  * Wrap build-deps and deps.
+
+ -- Loic Minier <lool@dooz.org>  Fri, 03 Aug 2007 09:39:09 +0200
+
 intltool (0.36.0-1) unstable; urgency=low
 
   * New upstream release.

@@ -3,13 +3,20 @@ Section: devel
 Priority: optional
 Maintainer: Jordi Mallach <jordi@debian.org>
 Uploaders: @GNOME_TEAM@
-Build-Depends: debhelper (>= 4.1.0), cdbs, gnome-pkg-tools (>= 0.10)
+Build-Depends: debhelper (>= 4.1.0),
+               cdbs,
+               gnome-pkg-tools (>= 0.10)
 Build-Depends-Indep: libxml-parser-perl
 Standards-Version: 3.7.2.0
 
 Package: intltool
 Architecture: all
-Depends: gettext (>= 0.10.36-1), patch, automake1.7 | automaken, ${perl:Depends}, libxml-parser-perl, file
+Depends: gettext (>= 0.10.36-1),
+         patch,
+         automake1.7 | automaken,
+         ${perl:Depends},
+         libxml-parser-perl,
+         file
 Provides: xml-i18n-tools
 Description: Utility scripts for internationalizing XML
  Automatically extracts translatable strings from oaf, glade, bonobo
