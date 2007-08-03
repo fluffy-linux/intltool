@@ -1,3 +1,11 @@
+intltool (0.36.0-1) unstable; urgency=low
+
+  * New upstream release.
+    - Drop patch 70_fix-intltool-extract-check, merged upstream.
+    - Drop patch 71_m4-warnings, merged upstream.
+
+ -- Loic Minier <lool@dooz.org>  Fri, 03 Aug 2007 09:36:48 +0200
+
 intltool (0.35.5-4) unstable; urgency=low
 
   * New patch, 71_m4-warnings, fixes warnings in m4 macros; thanks
