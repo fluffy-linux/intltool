@@ -1,4 +1,4 @@
-intltool (0.36.0-2) unstable; urgency=low
+intltool (0.36.0-2) UNRELEASED; urgency=low
 
   * Wrap build-deps and deps.
   * Bump debhelper compatibility level to 5 (from 3).
@@ -6,7 +6,7 @@ intltool (0.36.0-2) unstable; urgency=low
   * Cleanup copyright.
   * Drop NEWS bits; running intltoolize is required regularly.
   * New patch, 60_check-configure-ac, also check for configure.ac and not
-    only configure.in when srcdir != builddir; GNOME #464474; closes: #436447.
+    only configure.in when srcdir != builddir; GNOME #464474.
 
  -- Loic Minier <lool@dooz.org>  Tue, 07 Aug 2007 22:52:21 +0200
 
