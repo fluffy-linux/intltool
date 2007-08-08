@@ -5,10 +5,11 @@ intltool (0.36.0-2) UNRELEASED; urgency=low
   * Fix watch file.
   * Cleanup copyright.
   * Drop NEWS bits; running intltoolize is required regularly.
-  * New patch, 60_check-configure-ac, also check for configure.ac and not
-    only configure.in when srcdir != builddir; GNOME #464474.
+  * New patch, 60_fix-configure-path, fixes warnings during distcheck when
+    srcdir != builddir and the configure source is named configure.ac; from
+    SVN r690; GNOME #464474; Debian #436447.
 
- -- Loic Minier <lool@dooz.org>  Tue, 07 Aug 2007 22:52:21 +0200
+ -- Loic Minier <lool@dooz.org>  Wed, 08 Aug 2007 08:44:31 +0200
 
 intltool (0.36.0-1) unstable; urgency=low
 
