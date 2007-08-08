@@ -1,0 +1,21 @@
+GNOME #464474; Debian #436447; from SVN r691; ignore _build dir (result of
+distcheck) when looking for missing files in srcdir.
+
+2007-08-07  Rodney Dawes  <dobey.pwns@gmail.com>
+
+        * intltool-update.in.in (FindLeftoutFiles):
+        Strip _build/ from the path name, to ignore some files during distcheck
+
+        Fixes #464474
+
+diff -Nur intltool-0.36.0/intltool-update.in.in intltool-0.36.0.new/intltool-update.in.in
+--- intltool-0.36.0/intltool-update.in.in	2007-08-08 08:45:42.000000000 +0200
++++ intltool-0.36.0.new/intltool-update.in.in	2007-08-08 08:46:12.000000000 +0200
+@@ -517,6 +517,7 @@
+         $srcdir =~ s#^../##;
+         $dummy =~ s#^$srcdir/../##;
+         $dummy =~ s#^$srcdir/##;
++        $dummy =~ s#_build/##;
+ 	if (!exists($in2{$dummy}))
+ 	{
+ 	    push @result, $dummy

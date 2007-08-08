@@ -1,4 +1,4 @@
-intltool (0.36.0-2) UNRELEASED; urgency=low
+intltool (0.36.0-2) unstable; urgency=low
 
   * Wrap build-deps and deps.
   * Bump debhelper compatibility level to 5 (from 3).
@@ -8,8 +8,11 @@ intltool (0.36.0-2) UNRELEASED; urgency=low
   * New patch, 60_fix-configure-path, fixes warnings during distcheck when
     srcdir != builddir and the configure source is named configure.ac; from
     SVN r690; GNOME #464474; Debian #436447.
+  * New patch, 61_ignore-missing-in-distcheck-build-dir, ignore _build dir
+    (result of distcheck) when looking for missing files in srcdir; GNOME
+    #464474; from SVN r691; closes: #436447.
 
- -- Loic Minier <lool@dooz.org>  Wed, 08 Aug 2007 08:44:31 +0200
+ -- Loic Minier <lool@dooz.org>  Wed, 08 Aug 2007 08:48:05 +0200
 
 intltool (0.36.0-1) unstable; urgency=low
 
