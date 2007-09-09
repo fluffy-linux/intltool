@@ -1,3 +1,12 @@
+intltool (0.36.1-1) unstable; urgency=low
+
+  * New upstream release:
+    - Drop patch 60_fix-configure-path.patch, merged upstream.
+    - Drop patch61_ignore-missing-in-distcheck-build-dir.patch,
+      merged upstream.
+
+ -- Sebastian Dröge <slomo@debian.org>  Sun, 09 Sep 2007 08:23:03 +0200
+
 intltool (0.36.0-2) unstable; urgency=low
 
   * Wrap build-deps and deps.
