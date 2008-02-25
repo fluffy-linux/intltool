@@ -1,3 +1,11 @@
+intltool (0.37.1-1) unstable; urgency=low
+
+  * New upstream bugfix release:
+    + debian/patches/60_makevars-continuations.patch:
+      - Dropped, merged upstream.
+
+ -- Sebastian Dröge <slomo@debian.org>  Mon, 25 Feb 2008 06:42:16 +0100
+
 intltool (0.37.0-2) unstable; urgency=low
 
   * New patch, 60_makevars-continuations, unwraps variable definitions on
