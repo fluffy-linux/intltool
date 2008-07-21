@@ -7,7 +7,7 @@ Build-Depends: debhelper (>= 5),
                cdbs,
                gnome-pkg-tools (>= 0.10)
 Build-Depends-Indep: libxml-parser-perl
-Standards-Version: 3.7.3
+Standards-Version: 3.8.0
 
 Package: intltool
 Architecture: all
