@@ -13,7 +13,7 @@ Package: intltool
 Architecture: all
 Depends: gettext (>= 0.10.36-1),
          patch,
-         automake1.7 | automaken,
+         automake | automaken,
          ${perl:Depends},
          libxml-parser-perl,
          file
