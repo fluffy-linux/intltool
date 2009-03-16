@@ -5,7 +5,8 @@ Maintainer: Jordi Mallach <jordi@debian.org>
 Uploaders: @GNOME_TEAM@
 Build-Depends: debhelper (>= 5),
                cdbs,
-               gnome-pkg-tools (>= 0.10)
+               gnome-pkg-tools (>= 0.10),
+               perl (>= 5.8.1)
 Build-Depends-Indep: libxml-parser-perl
 Standards-Version: 3.8.0
 
@@ -15,6 +16,7 @@ Depends: gettext (>= 0.10.36-1),
          patch,
          automake | automaken,
          ${perl:Depends},
+         perl (>= 5.8.1),
          libxml-parser-perl,
          file
 Provides: xml-i18n-tools
