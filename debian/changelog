@@ -1,3 +1,17 @@
+intltool (0.41.0-1) unstable; urgency=low
+
+  * New upstream release (Closes: #570624):
+    + Fixes outdates instructions in README (Closes: #508411).
+    + Fixes inconsistencies when /tmp contains po files (Closes: #518533).
+    + Ships again intltool-update.in and friends (Closes: #484721).
+    + Adds ctags stumps to Makefile.in.in (Closes: #532730).
+    + Handles entries with dashes in .desktop files (Closes: #502561).
+    + debian/watch,
+      debian/rules:
+      - Update upstream release location.
+
+ -- Sebastian Dröge <slomo@debian.org>  Fri, 26 Feb 2010 11:32:43 +0100
+
 intltool (0.40.6-2) unstable; urgency=low
 
   * 01_linguas_escaping.patch: new patch, stolen upstream. Fixes use of 

@@ -1,4 +1,4 @@
 version=2
-http://ftp.gnome.org/pub/GNOME/sources/intltool/([\d.]*)/ \
-	intltool-(.*)\.tar\.gz \
+https://launchpad.net/intltool/+download \
+	http://launchpad\.net/intltool/trunk/.+/\+download/intltool-(.*)\.tar\.gz \
 	debian uupdate
