@@ -9,6 +9,8 @@ intltool (0.41.0-1) unstable; urgency=low
     + debian/watch,
       debian/rules:
       - Update upstream release location.
+    + debian/patches/01_linguas_escaping.patch:
+      - Dropped, merged upstream.
 
  -- Sebastian Dröge <slomo@debian.org>  Fri, 26 Feb 2010 11:32:43 +0100
 
