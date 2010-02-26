@@ -1,4 +1,7 @@
-intltool (0.41.0-1) unstable; urgency=low
+intltool (0.41.0-1) UNRELEASED; urgency=low
+
+  * DO NOT UPLOAD UNTIL THIS IS FIXED:
+    https://bugs.launchpad.net/intltool/+bug/528361
 
   * New upstream release (Closes: #570624):
     + Fixes outdates instructions in README (Closes: #508411).
