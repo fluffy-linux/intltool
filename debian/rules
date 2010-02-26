@@ -4,6 +4,5 @@ include /usr/share/cdbs/1/rules/debhelper.mk
 include /usr/share/cdbs/1/rules/simple-patchsys.mk
 include /usr/share/cdbs/1/class/autotools.mk
 include /usr/share/gnome-pkg-tools/1/rules/uploaders.mk
--include /usr/share/gnome-pkg-tools/1/rules/gnome-get-source.mk
+-include /usr/share/gnome-pkg-tools/1/rules/lp-get-source.mk
 
-GNOME_DOWNLOAD_URL=http://launchpad.net/$(GNOME_MODULE)/trunk/$(DEB_UPSTREAM_VERSION)/+download/$(GNOME_TARBALL)
