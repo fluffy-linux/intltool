@@ -1,7 +1,4 @@
-intltool (0.41.0-1) UNRELEASED; urgency=low
-
-  * DO NOT UPLOAD UNTIL THIS IS FIXED:
-    https://bugs.launchpad.net/intltool/+bug/528361
+intltool (0.41.0-1) unstable; urgency=low
 
   * New upstream release (Closes: #570624):
     + Fixes outdates instructions in README (Closes: #508411).
@@ -14,6 +11,8 @@ intltool (0.41.0-1) UNRELEASED; urgency=low
       - Update upstream release location.
     + debian/patches/01_linguas_escaping.patch:
       - Dropped, merged upstream.
+  * debian/patches/01_NEWS.patch:
+    + Add NEWS file, generated from the upstream bzr log.
 
  -- Sebastian Dröge <slomo@debian.org>  Fri, 26 Feb 2010 11:32:43 +0100
 
