@@ -1,6 +1,95 @@
---- /dev/null	2010-03-19 09:24:52.224613983 +0100
-+++ intltool/NEWS	2010-03-19 17:15:51.625244383 +0100
-@@ -0,0 +1,7140 @@
+--- /dev/null	2010-03-24 19:19:18.784804621 +0100
++++ intltool/NEWS	2010-03-25 14:57:49.451314924 +0100
+@@ -0,0 +1,7229 @@
++------------------------------------------------------------
++revno: 713
++committer: Danilo Šegan <danilo@canonical.com>
++branch nick: trunk
++timestamp: Wed 2010-03-24 11:25:29 -0300
++message:
++  Prepare for 0.41.1 release.
++------------------------------------------------------------
++revno: 712
++committer: Danilo Šegan <danilo@canonical.com>
++branch nick: trunk
++timestamp: Wed 2010-03-24 11:25:17 -0300
++message:
++  Clean up test/*/Makefile.am files: add generated files to CLEANFILES and new test case to EXTRA_DIST.
++------------------------------------------------------------
++revno: 711
++committer: Danilo Šegan <danilo@canonical.com>
++branch nick: trunk
++timestamp: Fri 2010-03-19 19:32:52 +0100
++message:
++  Fix .py.in detection.
++------------------------------------------------------------
++revno: 710
++fixes bug(s): https://launchpad.net/bugs/493403
++committer: Danilo Šegan <danilo@canonical.com>
++branch nick: trunk
++timestamp: Fri 2010-03-19 12:59:14 +0100
++message:
++  Fix #493403: let 'intltool-update -m' pick up .py(.in)+ files as well. Patch by Fujiwara.
++------------------------------------------------------------
++revno: 709
++committer: Danilo Šegan <danilo@canonical.com>
++branch nick: trunk
++timestamp: Fri 2010-03-19 12:33:34 +0100
++message:
++  Fix some typos and errors.
++------------------------------------------------------------
++revno: 708
++committer: Danilo Šegan <danilo@canonical.com>
++branch nick: trunk
++timestamp: Fri 2010-03-19 10:55:26 +0100
++message:
++  Fix trailing whitespace in intltool-update.in.
++------------------------------------------------------------
++revno: 707
++fixes bug(s): https://launchpad.net/bugs/406810
++committer: Danilo Šegan <danilo@canonical.com>
++branch nick: trunk
++timestamp: Fri 2010-03-19 10:47:28 +0100
++message:
++  Fix #406810: make intltool-extract script detection work on Windows. Patch by Sam Thursfield.
++------------------------------------------------------------
++revno: 706 [merge]
++fixes bug(s): https://launchpad.net/bugs/515577
++committer: Danilo Šegan <danilo@canonical.com>
++branch nick: trunk
++timestamp: Fri 2010-03-19 10:20:33 +0100
++message:
++  Fix #515577: merge small README fixes from Pablo Castellano.
++------------------------------------------------------------
++revno: 705 [merge]
++committer: Danilo Šegan <danilo@canonical.com>
++branch nick: trunk
++timestamp: Thu 2010-03-18 22:54:32 +0100
++message:
++  Fix #409781: add context support to glade file extraction.
++------------------------------------------------------------
++revno: 704 [merge]
++fixes bug(s): https://launchpad.net/bugs/514295
++committer: Danilo Šegan <danilo@canonical.com>
++branch nick: trunk
++timestamp: Thu 2010-03-18 21:59:54 +0100
++message:
++  Fix #514295: intltool-update maintenance check should work with builddir != srcdir.
++------------------------------------------------------------
++revno: 703
++committer: Danilo Šegan <danilo@canonical.com>
++branch nick: trunk
++timestamp: Thu 2010-03-18 21:30:32 +0100
++message:
++  Fix up problem with r702 fix: spurious $ in the regex.
++------------------------------------------------------------
++revno: 702 [merge]
++committer: Danilo Šegan <danilo@canonical.com>
++branch nick: trunk
++timestamp: Sat 2009-12-19 11:46:52 +0100
++message:
++  Fix bug #498292: improve detection of files containing gettext calls in intltool-update to reduce number of false positives.
++------------------------------------------------------------
 +revno: 701
 +tags: intltool-0-41-0
 +committer: Rodney Dawes <dobey@gnome.org>

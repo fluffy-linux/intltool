@@ -1,6 +1,8 @@
 intltool (0.41.1-1) unstable; urgency=low
 
-  * New upstream release.
+  * New upstream release:
+    + debian/patches/01_NEWS.patch:
+      - Add NEWS file, generated from the upstream bzr log.
 
  -- Sebastian Dröge <slomo@debian.org>  Thu, 25 Mar 2010 11:29:12 +0100
 
