@@ -1,3 +1,15 @@
+intltool (0.41.1-3) unstable; urgency=low
+
+  * Set Maintainer to pkg-gnome-maintainers@lists.alioth.debian.org.
+  * Bump Standards-Version from 3.8.0 to 3.9.2; no changes needed.
+  * Bump Debhelper to v8. Update Build-Depends accordingly.
+  * Add Depends on ${misc:Depends}.
+  * debian/watch: don't uupdate, and remove debian/uupdate script.
+  * debian/copyright: point to versioned GPL-2.
+  * Add Homepage and Vcs-* fields.
+
+ -- Jordi Mallach <jordi@debian.org>  Thu, 13 Oct 2011 21:06:00 +0200
+
 intltool (0.41.1-2) unstable; urgency=low
 
   * Switch to 3.0 quilt format.
