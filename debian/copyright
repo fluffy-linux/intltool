@@ -1,14 +1,14 @@
 This package was debianized by Takuo KITAME <kitame@northeye.org> on
 Thu,  1 Feb 2001 10:53:39 +0900.
 
-It was downloaded from
-	ftp://ftp.gnome.org/pub/GNOME/sources/intltool/
+It was downloaded from:
+        <https://launchpad.net/intltool>
 
-Upstream Author: 
-	Darin Adler <darin@eazel.com>
-	Kenneth Christiansen <kenneth@gnu.org>
-	Maciej Stachowiak <mjs@eazel.com>
-	see AUTHORS file.
+Upstream Author:
+        Darin Adler <darin@eazel.com>
+        Kenneth Christiansen <kenneth@gnu.org>
+        Maciej Stachowiak <mjs@eazel.com>
+        see AUTHORS file.
 
 Copyright:
 
@@ -41,4 +41,4 @@ Copyright:
 # the same distribution terms that you use for the rest of that program.
 
 On Debian systems, the complete text of the GNU General
-Public License can be found in `/usr/share/common-licenses/GPL'.
+Public License can be found in `/usr/share/common-licenses/GPL-2'.
