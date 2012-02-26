@@ -2,6 +2,8 @@ intltool (0.50.2-1) unstable; urgency=low
 
   * New upstream release.
     - fixes backward compatibility issue with 0.41.x (LP: #903340).
+  * Upload to unstable, as this version seems safer.
+  * Bump to Standards-Version 3.9.3, with no changes needed.
 
  -- Jordi Mallach <jordi@debian.org>  Sun, 26 Feb 2012 20:42:03 +0100
 
