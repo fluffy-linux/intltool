@@ -1,3 +1,10 @@
+intltool (0.50.2-2) unstable; urgency=low
+
+  * Mark intltool as Multi-Arch: foreign to allow using this as
+    build dependency for cross-building. Thanks, Wookey! (closes: #664588)
+
+ -- Jordi Mallach <jordi@debian.org>  Fri, 30 Mar 2012 20:51:35 +0200
+
 intltool (0.50.2-1) unstable; urgency=low
 
   * New upstream release.
