@@ -15,6 +15,7 @@ Homepage: https://launchpad.net/intltool
 
 Package: intltool
 Architecture: all
+Multi-Arch: foreign
 Depends: gettext (>= 0.10.36-1),
          patch,
          automake | automaken,
