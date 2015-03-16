@@ -1,3 +1,25 @@
+intltool (0.50.2-3) UNRELEASED; urgency=medium
+
+  * debian/control{,.in}: Update for experimental
+
+ -- Iain Lane <laney@debian.org>  Mon, 16 Mar 2015 13:38:11 +0000
+
+intltool (0.50.2-2) unstable; urgency=low
+
+  * Mark intltool as Multi-Arch: foreign to allow using this as
+    build dependency for cross-building. Thanks, Wookey! (closes: #664588)
+
+ -- Jordi Mallach <jordi@debian.org>  Fri, 30 Mar 2012 20:51:35 +0200
+
+intltool (0.50.2-1) unstable; urgency=low
+
+  * New upstream release.
+    - fixes backward compatibility issue with 0.41.x (LP: #903340).
+  * Upload to unstable, as this version seems safer.
+  * Bump to Standards-Version 3.9.3, with no changes needed.
+
+ -- Jordi Mallach <jordi@debian.org>  Sun, 26 Feb 2012 20:42:03 +0100
+
 intltool (0.50.1-1) experimental; urgency=low
 
   [ Josselin Mouette ]
