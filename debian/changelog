@@ -1,4 +1,4 @@
-intltool (0.51.0-1) UNRELEASED; urgency=medium
+intltool (0.51.0-1) experimental; urgency=medium
 
   [ Rodney Dawes ]
   * New upstream release.
@@ -14,7 +14,7 @@ intltool (0.51.0-1) UNRELEASED; urgency=medium
   [ Iain Lane ]
   * debian/control{,.in}: Update for experimental
 
- -- Rodney Dawes <rodney.dawes@ubuntu.com>  Sun, 08 Mar 2015 21:48:23 -0400
+ -- Rodney Dawes <rodney.dawes@ubuntu.com>  Mon, 16 Mar 2015 18:17:42 +0000
 
 intltool (0.50.2-2) unstable; urgency=low
 
