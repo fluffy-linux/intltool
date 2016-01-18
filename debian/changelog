@@ -1,3 +1,10 @@
+intltool (0.51.0-2) UNRELEASED; urgency=medium
+
+  * Take patch from upstream bug#1490906 to silence warnings in
+    intltool-update when run against perl 5.22. (Closes: #788705)
+
+ -- Iain Lane <laney@debian.org>  Mon, 18 Jan 2016 11:58:40 +0000
+
 intltool (0.51.0-1) experimental; urgency=medium
 
   [ Rodney Dawes ]
