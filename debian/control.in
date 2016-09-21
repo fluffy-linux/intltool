@@ -3,7 +3,7 @@ Section: devel
 Priority: optional
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Uploaders: @GNOME_TEAM@
-Build-Depends: debhelper (>= 8),
+Build-Depends: debhelper (>= 10),
                gnome-pkg-tools (>= 0.10),
                perl (>= 5.8.1)
 Build-Depends-Indep: libxml-parser-perl
