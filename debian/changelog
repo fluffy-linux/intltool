@@ -1,11 +1,12 @@
-intltool (0.51.0-3) UNRELEASED; urgency=medium
+intltool (0.51.0-3) unstable; urgency=medium
 
   * Convert from cdbs to dh.
   * Bump debhelper compat level to 10.
   * Update Vcs-* to point at unstable.
   * Bump Standards-Version to 3.9.8.
+  * Upload to unstable.
 
- -- Michael Biebl <biebl@debian.org>  Wed, 21 Sep 2016 23:32:50 +0200
+ -- Michael Biebl <biebl@debian.org>  Wed, 21 Sep 2016 23:45:39 +0200
 
 intltool (0.51.0-2) experimental; urgency=medium
 
