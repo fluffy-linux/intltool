@@ -1,4 +1,4 @@
-intltool (0.51.0-4) UNRELEASED; urgency=medium
+intltool (0.51.0-4) unstable; urgency=medium
 
   [ gregor herrmann ]
   * Fix "Unescaped left brace in regex is deprecated at
@@ -6,7 +6,7 @@ intltool (0.51.0-4) UNRELEASED; urgency=medium
     With perl 5.26 these deprecation warnings are treated as errors.
     (Closes: #826471)
 
- -- Michael Biebl <biebl@debian.org>  Sun, 23 Jul 2017 17:14:43 +0200
+ -- Michael Biebl <biebl@debian.org>  Sun, 23 Jul 2017 17:33:10 +0200
 
 intltool (0.51.0-3) unstable; urgency=medium
 
