@@ -3,6 +3,7 @@ intltool (0.51.0-5) UNRELEASED; urgency=medium
   * Update Vcs fields for conversion to git
   * Add debian/gbp.conf
   * Bump Standards-Version to 4.1.2
+  * Bump debhelper compat to 11
 
  -- Jeremy Bicha <jbicha@debian.org>  Thu, 21 Dec 2017 22:18:54 -0500
 
