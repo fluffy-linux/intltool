@@ -1,8 +1,16 @@
-intltool (0.51.0-6) UNRELEASED; urgency=medium
+intltool (0.51.0-5.1) unstable; urgency=medium
 
+  * Non-maintainer upload.
+
+  [ Jeremy Bicha ]
   * Update Vcs fields for migration to https://salsa.debian.org/
 
- -- Jeremy Bicha <jbicha@debian.org>  Sat, 20 Jan 2018 15:44:08 -0500
+  [ Vagrant Cascadian ]
+  * debian/patches: Add patch from upstream to fix race intltool race
+    condition end up using a partial cache, resulting in missing
+    translations in some cases (Closes: #950444).
+
+ -- Vagrant Cascadian <vagrant@reproducible-builds.org>  Fri, 20 Nov 2020 12:53:23 -0800
 
 intltool (0.51.0-5) unstable; urgency=medium
 
