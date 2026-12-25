@@ -1,4 +1,4 @@
-#! /bin/sh
+#! /sw/bash/bin/sh
 # intltoolize - Prepare a package to use intltool.
 # @configure_input@
 # Copyright (C) 1996-1999 Free Software Foundation, Inc.
